@@ -7,7 +7,7 @@ mkdocs==0.17.5
 mkdocs-material==2.2.5
 Pygments>=2.2.0
 pygments-lexer-solidity>=0.0.2
-pymdown-extensions==4.6
+pymdown-extensions==11.0.1
 PyYAML>=4.2b1
 six>=1.11.0
 tornado==4.5.2
